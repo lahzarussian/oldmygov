@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проверка документа</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="top-bar-inner">
+            <div class="logo-box">
+                <img src="img/logo_mobile.png" alt="Логотип" class="logo-img">
+            </div>
+            <button class="menu-btn" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="page">
+        <section class="alert" role="alert">
+            <p>
+                Пожалуйста пройдите авторизацию чтобы система определила вас. Если документ принадлежит вам, введения ПИН кода не требуется.
+                <a href="#">Нажмите здесь для авторизации</a>.
+            </p>
+            <button class="alert-close" aria-label="Закрыть уведомление">×</button>
+        </section>
+
+        <section class="pin-block">
+            <h1>Введите PIN-код для просмотра документа</h1>
+
+            <label class="pin-label" for="pin">ПИН код</label>
+            <input id="pin" class="pin-input" type="text" inputmode="numeric" maxlength="10">
+
+            <button class="pin-submit" type="button">Открыть</button>
+
+            <p class="pin-hint">
+                PIN-код размещается рядом с QR-кодом документа
+            </p>
+        </section>
+
+        <section class="doc-preview" aria-hidden="true">
+            <img src="img/pin_code_document.jpg" alt="Образец документа с PIN-кодом" class="doc-image">
+        </section>
+    </main>
+</body>
+</html>
