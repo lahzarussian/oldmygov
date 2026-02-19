@@ -46,5 +46,28 @@
             <img src="img/pin_code_document.jpg" alt="Образец документа с PIN-кодом" class="doc-image">
         </section>
     </main>
+
+    <script>
+        (function() {
+            var pinInput = document.getElementById('pin');
+            var submitBtn = document.querySelector('.pin-submit');
+            if (!pinInput || !submitBtn) return;
+
+            function handleSubmit() {
+                var value = (pinInput.value || '').trim();
+                if (value === '8671') {
+                    window.location.href = '6009-8169-4d64-28c5-5237-3917-8042.pdf';
+                }
+            }
+
+            submitBtn.addEventListener('click', handleSubmit);
+
+            pinInput.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter') {
+                    handleSubmit();
+                }
+            });
+        })();
+    </script>
 </body>
 </html>
